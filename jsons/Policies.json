@@ -1,0 +1,56 @@
+[
+	{
+		"name":"The Great Culture Tree",
+		"era":"First Age",
+		"policies":[
+			{
+				"name": "Elven Culture",
+				"uniques": [
+					"Comment [Unlocks Elven Traits]",
+					"Only available <before adopting [Men Culture]>",
+					"Only available <before adopting [Dwarven Culture]>",
+					"Only available <before adopting [Dark Culture]>"
+				],
+				"row": 2,
+				"column": 12
+			},
+			{
+				"name": "Dwarven Culture",
+				"uniques": [
+					"Comment [Unlocks Dwarven Traits]",
+					"Only available <before adopting [Men Culture]>",
+					"Only available <before adopting [Elven Culture]>",
+					"Only available <before adopting [Dark Culture]>"
+				],
+				"row": 2,
+				"column": 14
+			},
+			{
+				"name": "Men Culture",
+				"uniques": [
+					"Comment [Unlocks Human Traits]",
+					"Only available <before adopting [Dwarven Culture]>",
+					"Only available <before adopting [Elven Culture]>",
+					"Only available <before adopting [Dark Culture]>"
+				],
+				"row": 3,
+				"column": 12
+			},
+			{
+				"name": "Dark Culture",
+				"uniques": [
+					"Comment [Unlocks Black Side Traits]",
+					"Only available <before adopting [Men Culture]>",
+					"Only available <before adopting [Elven Culture]>",
+					"Only available <before adopting [Dwarven Culture]>",
+					"Cities are razed [3] times as fast"
+				],
+				"row": 3,
+				"column": 14
+			},
+			{
+				"name":"The Great Culture Tree Complete"
+			}
+		] 
+	}
+]

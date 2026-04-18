@@ -1,0 +1,77 @@
+{
+    "name": "Global Uniques",
+    "uniques": [
+        "Requires establishing embassies to conduct advanced diplomacy",
+		
+		"[-25]% growth [in all cities] <when between [-11] and [6] [Happiness]>",
+        "[-50]% growth [in all cities] <when between [-11] and [0] [Happiness]>", //doesn't includes end/start
+        "Nullifies Growth [in all cities] <when below [-10] [Happiness]>",
+        "[-50]% [Production] [in all cities] <when below [-15] [Happiness]>",
+        "[-50]% Strength <for [All] units> <when below [-15] [Happiness]>",
+        "Cannot build [Settler] units <when below [-10] [Happiness]>",
+        "Rebel units may spawn <when below [-20] [Happiness]>",
+
+		//"Starts with [The Great Culture Tree] adopted",
+		//"Adopt [Elven Culture]"
+		//"Gain [1020] [Faith]",
+		//"Free [Great Prophet] appears", "Free [Great Prophet] appears", "Gain [20] [Faith]",
+		//"May choose [1] additional belief(s) of any type when [founding] a religion",
+		"Religion naturally spreads to cities [+1] tiles away"
+		
+		"[+15]% Strength <when number of [Cities] is less than [2]>",
+		"[+11]% Strength <when number of [Cities] is less than [3]>",
+		"[+11]% Strength <when number of [Cities] is less than [4]>",
+		"[+11]% Strength <when number of [Cities] is less than [5]>",
+		"[+11]% Strength <when number of [Cities] is less than [6]>",
+		"[+11]% Strength <when number of [Cities] is less than [7]>",
+		"[+11]% Strength <when number of [Cities] is less than [8]>",
+		"[+11]% Strength <when number of [Cities] is less than [9]>",
+		"[+11]% Strength <when number of [Cities] is less than [10]>",
+		"[+11]% Strength <when number of [Cities] is less than [11]>",
+		"[+11]% Strength <when number of [Cities] is less than [12]>",
+		
+		"[-125]% Strength <for [Barbarian] units>"
+		
+		"[+15]% Strength for cities <when number of [Cities] is less than [2]>",
+		"[+11]% Strength for cities <when number of [Cities] is less than [3]>",
+		"[+11]% Strength for cities <when number of [Cities] is less than [4]>",
+		"[+11]% Strength for cities <when number of [Cities] is less than [5]>",
+		"[+11]% Strength for cities <when number of [Cities] is less than [6]>",
+		"[+11]% Strength for cities <when number of [Cities] is less than [7]>",
+		"[+11]% Strength for cities <when number of [Cities] is less than [8]>",
+		"[+11]% Strength for cities <when number of [Cities] is less than [9]>",
+		"[+11]% Strength for cities <when number of [Cities] is less than [10]>",
+		"[+11]% Strength for cities <when number of [Cities] is less than [11]>",
+		"[+11]% Strength for cities <when number of [Cities] is less than [12]>",
+		
+		"[-50]% Production when constructing [Military] units [in all cities] <when number of [[Military] Units] is more than [-1]>",
+		"[15]% Production when constructing [Military] units [in all cities] <when number of [[Military] Units] is less than [3]>",
+		"[15]% Production when constructing [Military] units [in all cities] <when number of [[Military] Units] is less than [6]>",
+		"[15]% Production when constructing [Military] units [in all cities] <when number of [[Military] Units] is less than [9]>",
+		"[15]% Production when constructing [Military] units [in all cities] <when number of [[Military] Units] is less than [12]>",
+		"[15]% Production when constructing [Military] units [in all cities] <when number of [[Military] Units] is less than [15]>",
+		"[15]% Production when constructing [Military] units [in all cities] <when number of [[Military] Units] is less than [18]>",
+		"[15]% Production when constructing [Military] units [in all cities] <when number of [[Military] Units] is less than [21]>",
+		"[15]% Production when constructing [Military] units [in all cities] <when number of [[Military] Units] is less than [24]>",
+		"[15]% Production when constructing [Military] units [in all cities] <when number of [[Military] Units] is less than [27]>",
+		"[15]% Production when constructing [Military] units [in all cities] <when number of [[Military] Units] is less than [30]>"
+		
+
+        // TODO: Implement the uniques below
+        // "[+20]% [Culture] [in all cities] <during a golden age>",
+        // "[+20]% [Production] [in all cities] <during a golden age>",
+
+        // "[+10]% growth [in all cities] <during We Love The King Day>",
+
+        // "Nullifies All Yield <while is in resistance>",
+
+        // "[-25]% [Science] [in pupetted cities]" -- Imo cityFilters should ideally become conditionals anyway
+        // "[-25]% [Culture] [in pupetted cities]"
+
+        // "[+20]% [Production] [in cities connected via railroad]"
+        // something something unit supply
+    ],
+    "civilopediaText": [
+        {"text": "Global uniques are ruleset-wide modifiers that apply to all civilizations."}
+    ]
+}

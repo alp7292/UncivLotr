@@ -1,0 +1,95 @@
+[
+    // Source: the fandom, so take these with a grain of salt
+    // I also did some testing in the official version, but by far not all
+
+    {
+        "name": "First Age",
+        "researchAgreementCost": 150,
+        "startingSettlerCount": 1, // These values should not include the values given in Difficulties.json
+        "startingWorkerCount": 0,
+        "startingMilitaryUnitCount": 1,
+        "startingMilitaryUnit": "Workers",
+        "settlerPopulation": 1,
+        "baseUnitBuyCost": 200,
+        "embarkDefense": 4,
+        "startPercent": 0,
+        "citySound": "cityAncient",
+        "uniques": [
+		"May not generate great prophet equivalents naturally",
+        "Starting in this era disables religion"
+        ]
+        "iconRGB": [255, 87, 35]
+    },
+    {
+        "name": "Second Age",
+        "researchAgreementCost": 150,
+        "startingSettlerCount": 1, // These values should not include the values given in Difficulties.json
+        "startingWorkerCount": 0,
+        "startingMilitaryUnitCount": 1,
+        "startingMilitaryUnit": "Workers",
+        "settlerPopulation": 2,
+        "baseUnitBuyCost": 300,
+        "embarkDefense": 6,
+        "startPercent": 0,
+        "citySound": "cityAncient",
+        "uniques": [
+		"May not generate great prophet equivalents naturally",
+        "Starting in this era disables religion"
+        ]
+        "iconRGB": [233, 31, 99]
+    },
+    {
+        "name": "Third Age",
+        "researchAgreementCost": 150,
+        "startingSettlerCount": 1, // These values should not include the values given in Difficulties.json
+        "startingWorkerCount": 0,
+        "startingMilitaryUnitCount": 1,
+        "startingMilitaryUnit": "Workers",
+        "settlerPopulation": 3,
+        "baseUnitBuyCost": 400,
+        "embarkDefense": 8,
+        "startPercent": 0,
+        "citySound": "cityAncient",
+        "uniques": [
+		"May not generate great prophet equivalents naturally",
+        "Starting in this era disables religion"
+        ]
+        "iconRGB": [157, 39, 176]
+    },
+    {
+        "name": "Fourth Age",
+        "researchAgreementCost": 150,
+        "startingSettlerCount": 1, // These values should not include the values given in Difficulties.json
+        "startingWorkerCount": 0,
+        "startingMilitaryUnitCount": 1,
+        "startingMilitaryUnit": "Workers",
+        "settlerPopulation": 4,
+        "baseUnitBuyCost": 500,
+        "embarkDefense": 10,
+        "startPercent": 0,
+        "citySound": "cityAncient",
+        "uniques": [
+		"May not generate great prophet equivalents naturally",
+        "Starting in this era disables religion"
+        ]
+        "iconRGB": [104, 58, 183]
+    },
+    {
+        "name": "Fifth Age",
+        "researchAgreementCost": 150,
+        "startingSettlerCount": 1, // These values should not include the values given in Difficulties.json
+        "startingWorkerCount": 0,
+        "startingMilitaryUnitCount": 1,
+        "startingMilitaryUnit": "Workers",
+        "settlerPopulation": 5,
+        "baseUnitBuyCost": 600,
+        "embarkDefense": 12,
+        "startPercent": 0,
+        "citySound": "cityAncient",
+        "uniques": [
+		"May not generate great prophet equivalents naturally",
+        "Starting in this era disables religion"
+        ]
+        "iconRGB": [104, 58, 183]
+    },
+]

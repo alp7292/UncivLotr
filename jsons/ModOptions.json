@@ -1,0 +1,16 @@
+{
+		"isBaseRuleset": true,
+	"constants":{
+		"unitSupplyPerPopulation":0.25,
+		"minimalCityDistance":4,
+		"minimalCityDistanceOnDifferentContinents":4,
+		"cityWorkRange":5,
+		"cityExpandRange":5,
+		"minimumWarDuration":30,
+		"baseCityBombardRange":4 // 2
+		},
+    "uniques":[
+        "Allow raze capital",
+        "Allow raze holy city"
+    ]
+	}

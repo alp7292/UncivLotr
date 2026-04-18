@@ -1,0 +1,61 @@
+[
+	// First Age
+
+	// Always available
+	{
+		"name": "Grand Palace",
+		"isNationalWonder": true,
+		"production": 4,
+		"science": 2,
+		"gold": 2,
+		"culture": 2,
+		"cityStrength": 3,
+		"cost": 0,
+		"requiredTech": "T0a"
+		"uniques": ["Indicates the capital city"]
+	},
+	{
+		"name": "Occupation Forces",
+		"maintenance": 4,
+		"cost": 60,
+		"uniques": ["Removes extra unhappiness from annexed cities",
+			"Can only be built <in [Annexed] cities>"],
+		"requiredTech": "T0a"
+	},
+	{
+		"name": "Food Depot",
+		"food": 2,
+		"maintenance": 1,
+		"hurryCostModifier": 25,
+		"uniques": [
+			"[+1 Food] from [Deer] tiles [in this city]",
+			"[+1 Food] from [Bananas] tiles [in this city]",
+			"[+1 Food] from [Wheat] tiles [in this city]"],
+		"requiredTech": "T1b"
+	},
+	{
+		"name": "Scriptorium",
+		"hurryCostModifier": 25,
+		"maintenance": 1,
+		"science": 1,
+		"uniques": ["[+1 Science] per [3] population [in this city]"],
+		"requiredTech": "T1d"
+	},
+	{
+		"name": "Fane",
+		"happiness": 2,
+		"cost": 40,
+		"maintenance": 1,
+		"requiredTech": "T1d",
+		"uniques": []
+	},
+	{
+		"name": "Gathering Grounds",
+		"culture": 2,
+		"cost": 40,
+		"hurryCostModifier": 40,
+		"maintenance": 1,
+		"requiredTech": "T1d",
+		"uniques": ["Destroyed when the city is captured"]
+	},
+]

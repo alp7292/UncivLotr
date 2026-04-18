@@ -1,0 +1,828 @@
+[
+	//Spectator
+    //Not "Excluded from map editor" as it serves as placeholder for "Any Civ" starting locations
+	{
+		"name": "Spectator",
+		"outerColor": [255,255,255]
+//		"innerColor": [255,255,255]
+	},
+
+    {
+        "name": "Red Republic",
+        "leaderName": "Rudy",
+        "adjective": ["Redan"],
+        "personality": "Genericus",
+
+        "startIntroPart1": ".",
+        "startIntroPart2": ".",
+
+        "declaringWar": ".",
+        "attacked": ".",
+        "defeated": ".",
+        "introduction": ".",
+
+        "neutralHello": ".",
+        "hateHello": ".",
+
+        "tradeRequest": ".",
+
+        "outerColor": [100, 0, 0],
+        "innerColor": [255, 0, 0],
+        "uniqueName": "Rudy Blessing",
+        "cities": [
+            "Redmine",
+            "Reoun",
+            "Requeim",
+            "Rodanan",
+            "Raurpa",
+            "Ruper",
+            "Rangdan",
+            "Rudna",
+            "Ririu",
+            "Redno",
+            "Redast",
+            "Rilius",
+            "Reun",
+            "Requein",
+            "Ramui",
+            "Ruman",
+        ],
+    },
+    {
+        "name": "Orange Autocracy",
+        "leaderName": "Oranan",
+        "adjective": ["Orangen"],
+        "personality": "Genericus",
+
+        "startIntroPart1": ".",
+        "startIntroPart2": ".",
+
+        "declaringWar": ".",
+        "attacked": ".",
+        "defeated": ".",
+        "introduction": ".",
+
+        "neutralHello": ".",
+        "hateHello": ".",
+
+        "tradeRequest": ".",
+
+        "outerColor": [255, 150, 0],
+        "innerColor": [155, 100, 0],
+        "uniqueName": "Orange Fate",
+        "cities": [
+            "Orangemilly",
+            "Oranging",
+            "Orangish",
+            "Origan",
+            "Orpanama",
+            "Oranguma",
+            "Organisa",
+            "Orangemille",
+            "Orangae",
+            "Orangpa",
+            "Oringa",
+            "Orupallius",
+            "Orengi",
+            "Orandan",
+            "Orenad",
+            "Oraora",
+        ],
+    },
+    {
+        "name": "Yellow Federation",
+        "leaderName": "Yillow",
+        "adjective": ["Yellan"],
+        "personality": "Genericus",
+
+        "startIntroPart1": ".",
+        "startIntroPart2": ".",
+
+        "declaringWar": ".",
+        "attacked": ".",
+        "defeated": ".",
+        "introduction": ".",
+
+        "neutralHello": ".",
+        "hateHello": ".",
+
+        "tradeRequest": ".",
+
+        "outerColor": [100, 100, 0],
+        "innerColor": [255, 255, 0],
+        "uniqueName": "Yellow Order",
+        "cities": [
+            "Yellowstone",
+            "Yeum",
+            "Yadan",
+            "Ying",
+            "Yang",
+            "Yopor",
+            "Yemer",
+            "Yugur",
+            "Yemerium",
+            "Yellus",
+            "Yoman",
+            "Yuni",
+            "Yinau",
+            "Yomaina",
+            "Yimia",
+            "Yamaian",
+        ],
+    },
+    {
+        "name": "United Green",
+        "leaderName": "Grenny",
+        "adjective": ["Greenan"],
+        "personality": "Genericus",
+
+        "startIntroPart1": ".",
+        "startIntroPart2": ".",
+
+        "declaringWar": ".",
+        "attacked": ".",
+        "defeated": ".",
+        "introduction": ".",
+
+        "neutralHello": ".",
+        "hateHello": ".",
+
+        "tradeRequest": ".",
+
+        "outerColor": [0, 100, 0],
+        "innerColor": [0, 255, 0],
+        "uniqueName": "Green Golden Age",
+        "cities": [
+            "Greeneration",
+            "Gruna",
+            "Griduna",
+            "Gromo",
+            "Gredana",
+            "Greudan",
+            "Grimius",
+            "Grimaus",
+            "Grodam",
+            "Grumace",
+            "Gruqium",
+            "Gramar",
+            "Gracias",
+            "Gridanama",
+            "Grodanasa",
+            "Greenerma",
+        ],
+    },
+    {
+        "name": "Cyan Socialist",
+        "leaderName": "Cyanide",
+        "adjective": ["Cyan"],
+        "personality": "Genericus",
+
+        "startIntroPart1": ".",
+        "startIntroPart2": ".",
+
+        "declaringWar": ".",
+        "attacked": ".",
+        "defeated": ".",
+        "introduction": ".",
+
+        "neutralHello": ".",
+        "hateHello": ".",
+
+        "tradeRequest": ".",
+
+        "outerColor": [0, 255, 255],
+        "innerColor": [0, 100, 100],
+        "uniqueName": "Cyan Supremacy",
+        "cities": [
+            "Cyan HQ",
+            "Cyunon",
+            "Cyinamas",
+            "Cyowom",
+            "Cyimseles",
+            "Cyunada",
+            "Cyinmor",
+            "Cyongda",
+            "Cyenmana",
+            "Cyanillius",
+            "Cyinanny",
+            "Cyonal",
+            "Cyanusda",
+            "Cyinalla",
+            "Cyenariko",
+            "Cyunamda",
+        ],
+    },
+    {
+        "name": "Blue Empire",
+        "leaderName": "Bobby",
+        "adjective": ["Bluen"],
+        "personality": "Genericus",
+
+        "startIntroPart1": ".",
+        "startIntroPart2": ".",
+
+        "declaringWar": ".",
+        "attacked": ".",
+        "defeated": ".",
+        "introduction": ".",
+
+        "neutralHello": ".",
+        "hateHello": ".",
+
+        "tradeRequest": ".",
+
+        "outerColor": [0, 0, 100],
+        "innerColor": [0, 0, 255],
+        "uniqueName": "Blueish",
+        "cities": [
+            "Blueberry",
+            "Berry",
+            "Bayro",
+            "Bomy",
+            "Burpo",
+            "Bemerry",
+            "Bismarck",
+            "Bidaro",
+            "Bamadak",
+            "Biyro",
+            "Borrydan",
+            "Birryville",
+            "Beer",
+            "Bumma",
+            "Brena",
+            "Briena",
+        ],
+    },
+    {
+        "name": "Purple Plutocracy",
+        "leaderName": "Pipor",
+        "adjective": ["Purples"],
+        "personality": "Genericus",
+
+        "startIntroPart1": ".",
+        "startIntroPart2": ".",
+
+        "declaringWar": ".",
+        "attacked": ".",
+        "defeated": ".",
+        "introduction": ".",
+
+        "neutralHello": ".",
+        "hateHello": ".",
+
+        "tradeRequest": ".",
+
+        "outerColor": [150, 0, 150],
+        "innerColor": [100, 0, 100],
+        "uniqueName": "Purple World",
+        "cities": [
+            "Purplis",
+            "Purpna",
+            "Purplanada",
+            "Pirpo",
+            "Pirdans",
+            "Pindaon",
+            "Purplenive",
+            "Nove Purple",
+            "Purple o Curio",
+            "Purpma",
+            "Pormo",
+            "Permadan",
+            "Purplius",
+            "Purius",
+            "Purisudius",
+            "Puriusmaus",
+            ],
+        },
+        {
+        "name": "New Pink States",
+        "leaderName": "Pinkius",
+        "adjective": ["Pinky"],
+        "personality": "Genericus",
+
+        "startIntroPart1": ".",
+        "startIntroPart2": ".",
+
+        "declaringWar": ".",
+        "attacked": ".",
+        "defeated": ".",
+        "introduction": ".",
+
+        "neutralHello": ".",
+        "hateHello": ".",
+
+        "tradeRequest": ".",
+
+        "outerColor": [255, 0, 255],
+        "innerColor": [100, 0, 100 ],
+        "uniqueName": "Pink Freedom",
+        "cities": [
+            "Pinkytown",
+            "Ponkycity",
+            "Pinkydenny",
+            "Pinydily",
+            "Pinkili",
+            "Pinkie",
+            "Pinkish",
+            "Pongkin",
+            "Pishkin",
+            "Pinkini",
+            "Pinkdon",
+            "New Pilly",
+            "Piniry",
+            "Pinory",
+            "Pinkynis",
+            "PinkPink",
+        ],
+    },
+
+	{
+		"name": "Citystate_1",
+		"adjective": ["Citystate_1"],
+		"cityStateType": "Mercantile",
+
+		"declaringWar": ".",
+		"attacked": ".",
+		"defeated": ".",
+		"outerColor": [0, 0, 0],
+		"innerColor": [167, 162, 216],
+		"cities": ["Citystate_1"]
+	},
+	{
+		"name": "Citystate_2",
+		"adjective": ["Citystate_2"],
+		"cityStateType": "Mercantile",
+
+		"declaringWar": ".",
+		"attacked": ".",
+		"defeated": ".",
+		"outerColor": [0, 0, 0],
+		"innerColor": [167, 162, 216],
+		"cities": ["Citystate_2"]
+	},
+	{
+		"name": "Citystate_3",
+		"adjective": ["Citystate_3"],
+		"cityStateType": "Mercantile",
+
+		"declaringWar": ".",
+		"attacked": ".",
+		"defeated": ".",
+		"outerColor": [0, 0, 0],
+		"innerColor": [167, 162, 216],
+		"cities": ["Citystate_3"]
+	},
+	{
+		"name": "Citystate_4",
+		"adjective": ["Citystate_4"],
+		"cityStateType": "Mercantile",
+
+		"declaringWar": ".",
+		"attacked": ".",
+		"defeated": ".",
+		"outerColor": [0, 0, 0],
+		"innerColor": [167, 162, 216],
+		"cities": ["Citystate_4"]
+	},
+	{
+		"name": "Citystate_5",
+		"adjective": ["Citystate_5"],
+		"cityStateType": "Mercantile",
+
+		"declaringWar": ".",
+		"attacked": ".",
+		"defeated": ".",
+		"outerColor": [0, 0, 0],
+		"innerColor": [167, 162, 216],
+		"cities": ["Citystate_5"]
+	},
+	{
+		"name": "Citystate_6",
+		"adjective": ["Citystate_6"],
+		"cityStateType": "Mercantile",
+
+		"declaringWar": ".",
+		"attacked": ".",
+		"defeated": ".",
+		"outerColor": [0, 0, 0],
+		"innerColor": [167, 162, 216],
+		"cities": ["Citystate_6"]
+	},
+	{
+		"name": "Citystate_7",
+		"adjective": ["Citystate_7"],
+		"cityStateType": "Mercantile",
+
+		"declaringWar": ".",
+		"attacked": ".",
+		"defeated": ".",
+		"outerColor": [0, 0, 0],
+		"innerColor": [167, 162, 216],
+		"cities": ["Citystate_7"]
+	},
+	{
+		"name": "Citystate_8",
+		"adjective": ["Citystate_8"],
+		"cityStateType": "Mercantile",
+
+		"declaringWar": ".",
+		"attacked": ".",
+		"defeated": ".",
+		"outerColor": [0, 0, 0],
+		"innerColor": [167, 162, 216],
+		"cities": ["Citystate_8"]
+	},
+	{
+		"name": "Citystate_9",
+		"adjective": ["Citystate_9"],
+		"cityStateType": "Mercantile",
+
+		"declaringWar": ".",
+		"attacked": ".",
+		"defeated": ".",
+		"outerColor": [0, 0, 0],
+		"innerColor": [167, 162, 216],
+		"cities": ["Citystate_9"]
+	},
+	{
+		"name": "Citystate_10",
+		"adjective": ["Citystate_10"],
+		"cityStateType": "Mercantile",
+
+		"declaringWar": ".",
+		"attacked": ".",
+		"defeated": ".",
+		"outerColor": [0, 0, 0],
+		"innerColor": [167, 162, 216],
+		"cities": ["Citystate_10"]
+	},
+	{
+		"name": "Citystate_11",
+		"adjective": ["Citystate_11"],
+		"cityStateType": "Mercantile",
+
+		"declaringWar": ".",
+		"attacked": ".",
+		"defeated": ".",
+		"outerColor": [0, 0, 0],
+		"innerColor": [167, 162, 216],
+		"cities": ["Citystate_11"]
+	},
+	{
+		"name": "Citystate_12",
+		"adjective": ["Citystate_12"],
+		"cityStateType": "Mercantile",
+
+		"declaringWar": ".",
+		"attacked": ".",
+		"defeated": ".",
+		"outerColor": [0, 0, 0],
+		"innerColor": [167, 162, 216],
+		"cities": ["Citystate_12"]
+	},
+	{
+		"name": "Citystate_13",
+		"adjective": ["Citystate_13"],
+		"cityStateType": "Mercantile",
+
+		"declaringWar": ".",
+		"attacked": ".",
+		"defeated": ".",
+		"outerColor": [0, 0, 0],
+		"innerColor": [167, 162, 216],
+		"cities": ["Citystate_13"]
+	},
+	{
+		"name": "Citystate_14",
+		"adjective": ["Citystate_14"],
+		"cityStateType": "Mercantile",
+
+		"declaringWar": ".",
+		"attacked": ".",
+		"defeated": ".",
+		"outerColor": [0, 0, 0],
+		"innerColor": [167, 162, 216],
+		"cities": ["Citystate_14"]
+	},
+	{
+		"name": "Citystate_15",
+		"adjective": ["Citystate_15"],
+		"cityStateType": "Mercantile",
+
+		"declaringWar": ".",
+		"attacked": ".",
+		"defeated": ".",
+		"outerColor": [0, 0, 0],
+		"innerColor": [167, 162, 216],
+		"cities": ["Citystate_15"]
+	},
+	{
+		"name": "Citystate_16",
+		"adjective": ["Citystate_16"],
+		"cityStateType": "Mercantile",
+
+		"declaringWar": ".",
+		"attacked": ".",
+		"defeated": ".",
+		"outerColor": [0, 0, 0],
+		"innerColor": [167, 162, 216],
+		"cities": ["Citystate_16"]
+	},
+	{
+		"name": "Citystate_17",
+		"adjective": ["Citystate_17"],
+		"cityStateType": "Mercantile",
+
+		"declaringWar": ".",
+		"attacked": ".",
+		"defeated": ".",
+		"outerColor": [0, 0, 0],
+		"innerColor": [167, 162, 216],
+		"cities": ["Citystate_17"]
+	},
+	{
+		"name": "Citystate_18",
+		"adjective": ["Citystate_18"],
+		"cityStateType": "Mercantile",
+
+		"declaringWar": ".",
+		"attacked": ".",
+		"defeated": ".",
+		"outerColor": [0, 0, 0],
+		"innerColor": [167, 162, 216],
+		"cities": ["Citystate_18"]
+	},
+	{
+		"name": "Citystate_19",
+		"adjective": ["Citystate_19"],
+		"cityStateType": "Mercantile",
+
+		"declaringWar": ".",
+		"attacked": ".",
+		"defeated": ".",
+		"outerColor": [0, 0, 0],
+		"innerColor": [167, 162, 216],
+		"cities": ["Citystate_19"]
+	},
+	{
+		"name": "Citystate_20",
+		"adjective": ["Citystate_20"],
+		"cityStateType": "Mercantile",
+
+		"declaringWar": ".",
+		"attacked": ".",
+		"defeated": ".",
+		"outerColor": [0, 0, 0],
+		"innerColor": [167, 162, 216],
+		"cities": ["Citystate_20"]
+	},
+	{
+		"name": "Citystate_21",
+		"adjective": ["Citystate_21"],
+		"cityStateType": "Militaristic",
+
+		"declaringWar": ".",
+		"attacked": ".",
+		"defeated": ".",
+		"outerColor": [0, 0, 0],
+		"innerColor": [167, 162, 216],
+		"cities": ["Citystate_21"]
+	},
+	{
+		"name": "Citystate_22",
+		"adjective": ["Citystate_22"],
+		"cityStateType": "Militaristic",
+
+		"declaringWar": ".",
+		"attacked": ".",
+		"defeated": ".",
+		"outerColor": [0, 0, 0],
+		"innerColor": [167, 162, 216],
+		"cities": ["Citystate_22"]
+	},
+	{
+		"name": "Citystate_23",
+		"adjective": ["Citystate_23"],
+		"cityStateType": "Militaristic",
+
+		"declaringWar": ".",
+		"attacked": ".",
+		"defeated": ".",
+		"outerColor": [0, 0, 0],
+		"innerColor": [167, 162, 216],
+		"cities": ["Citystate_23"]
+	},
+	{
+		"name": "Citystate_24",
+		"adjective": ["Citystate_24"],
+		"cityStateType": "Militaristic",
+
+		"declaringWar": ".",
+		"attacked": ".",
+		"defeated": ".",
+		"outerColor": [0, 0, 0],
+		"innerColor": [167, 162, 216],
+		"cities": ["Citystate_24"]
+	},
+	{
+		"name": "Citystate_25",
+		"adjective": ["Citystate_25"],
+		"cityStateType": "Militaristic",
+
+		"declaringWar": ".",
+		"attacked": ".",
+		"defeated": ".",
+		"outerColor": [0, 0, 0],
+		"innerColor": [167, 162, 216],
+		"cities": ["Citystate_25"]
+	},
+	{
+		"name": "Citystate_26",
+		"adjective": ["Citystate_26"],
+		"cityStateType": "Militaristic",
+
+		"declaringWar": ".",
+		"attacked": ".",
+		"defeated": ".",
+		"outerColor": [0, 0, 0],
+		"innerColor": [167, 162, 216],
+		"cities": ["Citystate_26"]
+	},
+	{
+		"name": "Citystate_27",
+		"adjective": ["Citystate_27"],
+		"cityStateType": "Militaristic",
+
+		"declaringWar": ".",
+		"attacked": ".",
+		"defeated": ".",
+		"outerColor": [0, 0, 0],
+		"innerColor": [167, 162, 216],
+		"cities": ["Citystate_27"]
+	},
+	{
+		"name": "Citystate_28",
+		"adjective": ["Citystate_28"],
+		"cityStateType": "Militaristic",
+
+		"declaringWar": ".",
+		"attacked": ".",
+		"defeated": ".",
+		"outerColor": [0, 0, 0],
+		"innerColor": [167, 162, 216],
+		"cities": ["Citystate_28"]
+	},
+	{
+		"name": "Citystate_29",
+		"adjective": ["Citystate_29"],
+		"cityStateType": "Militaristic",
+
+		"declaringWar": ".",
+		"attacked": ".",
+		"defeated": ".",
+		"outerColor": [0, 0, 0],
+		"innerColor": [167, 162, 216],
+		"cities": ["Citystate_29"]
+	},
+	{
+		"name": "Citystate_30",
+		"adjective": ["Citystate_30"],
+		"cityStateType": "Militaristic",
+
+		"declaringWar": ".",
+		"attacked": ".",
+		"defeated": ".",
+		"outerColor": [0, 0, 0],
+		"innerColor": [167, 162, 216],
+		"cities": ["Citystate_30"]
+	},
+	{
+		"name": "Citystate_31",
+		"adjective": ["Citystate_31"],
+		"cityStateType": "Militaristic",
+
+		"declaringWar": ".",
+		"attacked": ".",
+		"defeated": ".",
+		"outerColor": [0, 0, 0],
+		"innerColor": [167, 162, 216],
+		"cities": ["Citystate_31"]
+	},
+		{
+		"name": "Citystate_32",
+		"adjective": ["Citystate_32"],
+		"cityStateType": "Militaristic",
+
+		"declaringWar": ".",
+		"attacked": ".",
+		"defeated": ".",
+		"outerColor": [0, 0, 0],
+		"innerColor": [167, 162, 216],
+		"cities": ["Citystate_32"]
+	},
+		{
+		"name": "Citystate_33",
+		"adjective": ["Citystate_33"],
+		"cityStateType": "Militaristic",
+
+		"declaringWar": ".",
+		"attacked": ".",
+		"defeated": ".",
+		"outerColor": [0, 0, 0],
+		"innerColor": [167, 162, 216],
+		"cities": ["Citystate_33"]
+	},
+		{
+		"name": "Citystate_34",
+		"adjective": ["Citystate_34"],
+		"cityStateType": "Militaristic",
+
+		"declaringWar": ".",
+		"attacked": ".",
+		"defeated": ".",
+		"outerColor": [0, 0, 0],
+		"innerColor": [167, 162, 216],
+		"cities": ["Citystate_34"]
+	},
+		{
+		"name": "Citystate_35",
+		"adjective": ["Citystate_35"],
+		"cityStateType": "Militaristic",
+
+		"declaringWar": ".",
+		"attacked": ".",
+		"defeated": ".",
+		"outerColor": [0, 0, 0],
+		"innerColor": [167, 162, 216],
+		"cities": ["Citystate_35"]
+	},
+		{
+		"name": "Citystate_36",
+		"adjective": ["Citystate_36"],
+		"cityStateType": "Militaristic",
+
+		"declaringWar": ".",
+		"attacked": ".",
+		"defeated": ".",
+		"outerColor": [0, 0, 0],
+		"innerColor": [167, 162, 216],
+		"cities": ["Citystate_36"]
+	},
+		{
+		"name": "Citystate_37",
+		"adjective": ["Citystate_37"],
+		"cityStateType": "Militaristic",
+
+		"declaringWar": ".",
+		"attacked": ".",
+		"defeated": ".",
+		"outerColor": [0, 0, 0],
+		"innerColor": [167, 162, 216],
+		"cities": ["Citystate_37"]
+	},
+		{
+		"name": "Citystate_38",
+		"adjective": ["Citystate_3"],
+		"cityStateType": "Militaristic",
+
+		"declaringWar": ".",
+		"attacked": ".",
+		"defeated": ".",
+		"outerColor": [0, 0, 0],
+		"innerColor": [167, 162, 216],
+		"cities": ["Citystate_38"]
+	},
+		{
+		"name": "Citystate_39",
+		"adjective": ["Citystate_39"],
+		"cityStateType": "Militaristic",
+
+		"declaringWar": ".",
+		"attacked": ".",
+		"defeated": ".",
+		"outerColor": [0, 0, 0],
+		"innerColor": [167, 162, 216],
+		"cities": ["Citystate_39"]
+	},
+		{
+		"name": "Citystate_40",
+		"adjective": ["Citystate_40"],
+		"cityStateType": "Militaristic",
+
+		"declaringWar": ".",
+		"attacked": ".",
+		"defeated": ".",
+		"outerColor": [0, 0, 0],
+		"innerColor": [167, 162, 216],
+		"cities": ["Citystate_40"]
+	},
+
+	//Barbarian
+	{
+		"name": "Barbarians",
+		"outerColor": [0,0,0],
+        "innerColor": [185,12,12],
+		"uniques": ["Excluded from map editor",]
+	}
+
+]

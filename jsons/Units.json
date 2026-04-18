@@ -1,0 +1,60 @@
+[
+
+	// Info according to Civilization Wiki and https://www.civfanatics.com/civ5/info/units/gods-and-kings/
+
+	/* First Age */
+	{
+		"name": "Workers",
+		"unitType": "Civilian",
+		"movement": 2,
+		"requiredTech": "T0a",
+		"uniques": ["Can build [Land] improvements on tiles", "Automation is a primary action"],
+		"cost": 70
+	},
+	{
+		"name": "Settlers",
+		"unitType": "Civilian",
+		"movement": 2,
+		"cost": 106,
+		"requiredTech": "T0a",
+		"uniques": ["Founds a new city <by consuming this unit>", "Excess Food converted to Production when under construction",
+			"Requires at least [2] population"],
+		"hurryCostModifier": 20
+	},
+	{
+		"name": "Worker Boats",
+		"unitType": "Civilian Water",
+		"movement": 4,
+		"cost": 30,
+		"requiredTech": "T1a",
+		"uniques": ["Cannot enter ocean tiles <before discovering [Advanced Seafaring]>", "May create improvements on water resources",
+            "Uncapturable", "Automation is a primary action"]
+	},
+	{
+		"name": "Warriors",
+		"unitType": "Sword",
+		"movement": 2,
+		"strength": 8,
+		"cost": 40,
+		"requiredTech": "T0a",
+		//"obsoleteTech": "Metal Casting",
+		//"upgradesTo": "Swordsman",
+		//"uniques": ["May upgrade to [Spearman] through ruins-like effects"],
+		"attackSound": "nonmetalhit",
+        "civilopediaText": [
+			{"text": "This is your basic, club-swinging fighter."}
+		]
+	},
+	{
+		"name": "Archers",
+		"unitType": "Archery",
+		"movement": 2,
+		"strength": 5,
+		"rangedStrength": 7,
+		"cost": 40,
+		"requiredTech": "T1c",
+		//"obsoleteTech": "Construction",
+		//"upgradesTo": "Composite Bowman",
+		"attackSound": "arrow"
+	},
+]

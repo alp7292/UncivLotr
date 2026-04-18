@@ -1,0 +1,123 @@
+[
+	{
+		"columnNumber": 0,
+		"era": "First Age",
+		"techCost": 0,
+		"buildingCost": 0,
+		"wonderCost": 0,
+		"techs": [
+			{
+				"name": "T0a",
+				"row": 3,
+				"quote": "",
+				"uniques": [
+				"Starting tech",
+				"Enables Open Borders agreements",
+				
+				"Enables Defensive Pacts",
+				"Enables establishment of embassies"
+				
+				"Roads connect tiles across rivers",
+				"Enables conversion of city production to [Gold]",
+				"Enables conversion of city production to [Science]",
+				"Improves movement speed on roads",
+				"[+2] Movement <for [Embarked] units>","Enables [Embarked] units to enter ocean tiles",
+				
+				//"Enables Research agreements",
+				//"Reveals the entire map",
+				
+				]
+			}
+		]
+	},
+	{
+		"columnNumber": 1,
+		"era": "First Age",
+		"techCost": 30,
+		"buildingCost": 0,
+		"wonderCost": 0,
+		"techs": [
+			{
+				"name": "T1a",
+				"prerequisites": ["T0a"],
+				"row": 3,
+				"quote": "seafaring",
+				"uniques": [
+				"Enables embarkation for land units",
+				]
+			},
+			{
+				"name": "T1b",
+				"prerequisites": ["T0a"],
+				"row": 6,
+				"quote": "food",
+				"uniques": [
+
+				]
+			},
+			{
+				"name": "T1c",
+				"prerequisites": ["T0a"],
+				"row": 9,
+				"quote": "tools",
+				"uniques": [
+
+				]
+			},
+			{
+				"name": "T1d",
+				"prerequisites": ["T0a"],
+				"row": 12,
+				"quote": "culture happines",
+				"uniques": [
+
+				]
+			},
+		]
+	},
+	{
+		"columnNumber": 2,
+		"era": "First Age",
+		"techCost": 40,
+		"buildingCost": 0,
+		"wonderCost": 0,
+		"techs": [
+			{
+				"name": "T2a",
+				"prerequisites": ["T1a"],
+				"row": 3,
+				"quote": "mining and Industry",
+				"uniques": [
+				
+				]
+			},
+			{
+				"name": "T2b",
+				"prerequisites": ["T1a"],
+				"row": 6,
+				"quote": "",
+				"uniques": [
+
+				]
+			},
+			{
+				"name": "T2c",
+				"prerequisites": ["T1a"],
+				"row": 9,
+				"quote": "",
+				"uniques": [
+
+				]
+			},
+			{
+				"name": "T2d",
+				"prerequisites": ["T1a"],
+				"row": 12,
+				"quote": "",
+				"uniques": [
+
+				]
+			}
+		]
+	},
+]

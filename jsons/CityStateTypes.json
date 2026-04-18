@@ -1,0 +1,21 @@
+[
+    {
+        "name": "Mercantile",
+        "friendBonusUniques": [
+            "[+2 Happiness] <before the [Second Age]>",
+            "[+3 Happiness] <starting from the [Second Age]>"
+        ],
+        "allyBonusUniques": [
+            "[+2 Happiness] <before the [Second Age]>",
+            "[+3 Happiness] <starting from the [Second Age]>",
+            "Provides a unique luxury"
+        ],
+        "color": [255, 216, 0]
+    },
+    {
+        "name": "Militaristic",
+        "friendBonusUniques": ["Provides military units every ≈[25] turns"],
+        "allyBonusUniques": ["Provides military units every ≈[15] turns"],
+        "color": [255, 0, 0]
+    }
+]

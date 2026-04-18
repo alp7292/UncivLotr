@@ -1,0 +1,35 @@
+[
+	{
+		//"aiMajorCivBonusStartingUnits": ["Settler", "Worker", "Worker", "Era Starting Unit", "Era Starting Unit", "Era Starting Unit"],
+		//"aiCityStateBonusStartingUnits": ["Worker", "Worker", "Era Starting Unit", "Era Starting Unit", "Era Starting Unit"],
+		//"playerBonusStartingUnits": ["Settler", "Worker", "Worker", "Era Starting Unit", "Era Starting Unit", "Era Starting Unit"],
+		"name": "Chieftain",
+		"baseHappiness": 20,
+		"extraHappinessPerLuxury": 1, //base bonus is 4
+		"researchCostModifier": 1,
+		"unitCostModifier": 1,
+		"unitSupplyBase": 10,
+		"unitSupplyPerCity": 2,
+		"buildingCostModifier": 1,
+		"policyCostModifier": 1,
+		"unhappinessModifier": 1,
+		"barbarianBonus": 0,
+		"barbarianSpawnDelay": 0,
+		"playerBonusStartingUnits": ["Workers"],
+        "aiDifficultyLevel": "Chieftain",
+		"aiCityGrowthModifier": 1,
+		"aiUnitCostModifier": 1,
+		"aiBuildingCostModifier": 1,
+		"aiWonderCostModifier": 2,
+		"aiBuildingMaintenanceModifier": 1,
+		"aiUnitMaintenanceModifier": 1,
+		"aiUnitSupplyModifier": 0,
+		"aiFreeTechs": [],
+		"aiMajorCivBonusStartingUnits": ["Workers"],
+		"aiCityStateBonusStartingUnits": ["Workers"],
+		"aiUnhappinessModifier": 1,
+		"aisExchangeTechs": false,
+		"turnBarbariansCanEnterPlayerTiles": 0,
+		"clearBarbarianCampReward": 50
+	}
+]

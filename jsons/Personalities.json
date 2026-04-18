@@ -1,0 +1,32 @@
+[
+  {
+    "name": "Genericus",
+    "production": 10,
+    "food": 10,
+    "gold": 10,
+    "science": 10,
+    "culture": 10,
+    "happiness": 10,
+    "faith": 10,
+    "military": 10,
+    "aggressive": 10,
+    "declareWar": 10,
+    "commerce": 0,
+    "diplomacy": 0,
+    "loyal": 0,
+    "expansion": 10,
+    "denounceWillingness": 7,
+    "priorities": {
+      "Tradition": 6,
+      "Liberty": 6,
+      "Honor": 7,
+      "Commerce": 5,
+      "Patronage": 7,
+      "Piety": 6,
+      "Rationalism": 9,
+      "Freedom": 7,
+      "Autocracy": 7,
+      "Order": 7
+    }
+  }
+]
